@@ -22,7 +22,18 @@ def test_curated_metadata_is_complete_and_consistent():
         | pl.col("antigen.species").is_null() | (pl.col("antigen.species") == ""))
     assert missing.is_empty(), f"{missing.height} records need representative peptide parents"
     parents = records.select("antigen.epitope", "antigen.gene", "antigen.species").unique()
-    conflicts = parents.group_by("antigen.epitope").len().filter(pl.col("len") > 1)
+    # #1412: one self VL9 peptide is also a CMV UL40 peptide. Keep both origins.
+    vl9 = pl.col("antigen.epitope") == "VMAPRTLIL"
+    origin = ["antigen.species", "antigen.gene"]
+    viral = records.filter(pl.col("record_id").is_in(["VDJDB0000020989", "VDJDB0000021137"]))
+    assert viral.filter(vl9).select(origin).rows() == [("CMV", "UL40")] * 2
+    walters = records.filter(pl.col("reference.id") == "doi:10.64898/2026.10.12.758648")
+    if walters.height:
+        assert walters.filter(vl9).select(origin).rows() == [("HomoSapiens", "HLA-C")] * walters.height
+    assert set(parents.filter(vl9).select(origin).rows()) <= {
+        ("HomoSapiens", "HLA-C"), ("CMV", "UL40"),
+    }
+    conflicts = parents.filter(~vl9).group_by("antigen.epitope").len().filter(pl.col("len") > 1)
     assert conflicts.is_empty(), f"{conflicts.height} epitopes need one canonical parent pair"
     class_ii = records.filter(pl.col("mhc.class") == "MHCII")
     partial = class_ii.filter(
