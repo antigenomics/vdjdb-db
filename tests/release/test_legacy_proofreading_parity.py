@@ -54,7 +54,9 @@ pytestmark = pytest.mark.release
 # Primary Cukalac and Kuczma fragments are retained and flagged after labelled segment inference.
 # PMID19317896 adds 333 literal published TRB cores; assembly and anchor reports retain
 # observations whose source calls cannot supply every anchor. Full CI measured 2783 findings.
-LEGACY_JUNCTION_FINDINGS = 2783
+# Before this intake 3150 chains triggered the retired check. #1409 adds 56 TRAJ44
+# and 21 TRAJ7 calls. #1424 adds 13 TRAJ35 calls. The unexplained remainder must stay zero.
+LEGACY_JUNCTION_FINDINGS = 3240
 #: Legacy's `gene_match_check`, human only, as the driver ran it.
 LEGACY_GENE_FINDINGS = 2582
 #: A band, because both numbers move with every chunk. What must not move is the *remainder*, which is
