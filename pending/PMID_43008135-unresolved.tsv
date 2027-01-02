@@ -1,0 +1,13 @@
+reference.id	source	discovery.target	candidate	alpha.accession	beta.accession	antigen.epitope	comment
+PMID:43008135	S11A	G12V/C*01:02	1	PZ710440	PZ710441	AGGVGKSAL	WT CD69 at 1 uM is 12%. No individual binary classification. Mutant peptide already imported.
+PMID:43008135	S11A	G12V/C*01:02	2	PZ710442	PZ710443	AGGVGKSAL	WT CD69 at 1 uM is 8%. No individual binary classification. Mutant peptide already imported.
+PMID:43008135	S11A	G12V/C*01:02	3	PZ710444	PZ710445	AGGVGKSAL	WT CD69 at 1 uM is 23%. No individual binary classification. Mutant peptide already imported.
+PMID:43008135	S14	G12V/C*03:03	1	PZ710446	PZ710447		SW620 cytotoxicity with HLA-C*03:03. Need a candidate-specific 9-mer or 10-mer assignment. Source label indicates discovery allele.
+PMID:43008135	S14	G12V/C*03:03	2	PZ710448	PZ710449		SW620 cytotoxicity with HLA-C*03:03. Need a candidate-specific 9-mer or 10-mer assignment. Source label indicates discovery allele.
+PMID:43008135	S14	G12V/C*03:03	3	PZ710450	PZ710451		SW620 cytotoxicity with HLA-C*03:03. Need a candidate-specific 9-mer or 10-mer assignment. Source label indicates discovery allele.
+PMID:43008135	S14	G12V/C*03:03	4	PZ710452	PZ710453		SW620 cytotoxicity with HLA-C*03:03. Need a candidate-specific 9-mer or 10-mer assignment. Source label indicates discovery allele.
+PMID:43008135	S14	G12V/C*03:04	1	PZ710454	PZ710455		SW620 cytotoxicity with HLA-C*03:03. Need a candidate-specific 9-mer or 10-mer assignment. Source label indicates discovery allele.
+PMID:43008135	S14	G12V/C*03:04	2	PZ710456	PZ710457		SW620 cytotoxicity with HLA-C*03:03. Need a candidate-specific 9-mer or 10-mer assignment. Source label indicates discovery allele.
+PMID:43008135	S14	G12V/C*03:04	3	PZ710458	PZ710459		SW620 cytotoxicity with HLA-C*03:03. Need a candidate-specific 9-mer or 10-mer assignment. Source label indicates discovery allele.
+PMID:43008135	S14	G12V/C*03:04	4	PZ710460	PZ710461		SW620 cytotoxicity with HLA-C*03:03. Need a candidate-specific 9-mer or 10-mer assignment. Source label indicates discovery allele.
+PMID:43008135	S14	G12V/C*03:04	5	PZ710462	PZ710463		SW620 cytotoxicity with HLA-C*03:03. Need a candidate-specific 9-mer or 10-mer assignment. Source label indicates discovery allele.
