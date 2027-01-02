@@ -86,8 +86,8 @@ def scored(tables: dict[str, pl.DataFrame]) -> list[tuple[float, str]]:
     # #1369 restores 7107 template-labelled TRB observations; the GIL cohort is unchanged.
     # #1419 and #1424 add 23 and 30 human TRB observations outside GILGFVFTL.
     # #1382, #1412 and #1422 add 146 human beta chains outside GILGFVFTL.
-    # #1415, #457, #563 and #1231 add 89 human beta chains outside GILGFVFTL.
-    assert result["units"][0] == 265424
+    # #1415, #457, #563 and #1231 add 91 human beta chains outside GILGFVFTL.
+    assert result["units"][0] == 265426
     # #1371 consolidates one redundant GIL observation; motif acceptance is unchanged.
     assert result["given_units"][0] == 18588
     return [(row["lift"], row["term"]) for row in result.iter_rows(named=True)]
