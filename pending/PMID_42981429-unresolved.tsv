@@ -1,3 +1,0 @@
-reference.id	meta.clone.id	cdr3.alpha	cdr3.beta	antigen.epitope	mhc.a	S1.alpha.validated	S1.beta.validated	S8.affinity.M	S8.avidity.M	comment
-PMID:42981429	G12D_Tran9-12	CLVGDRDQAGTALIF	CASSLEQTPYGYTF	GADGVGKSA	HLA-C*08:02	Yes	Yes	N.B.	N.B.	Resolve Data S1 validation against Table S8 for this receptor before classifying.
-PMID:42981429	G12D_Tran9-25	CLVGDIDQAGTDLIF	CASSLGEGRVDGYTF	GADGVGKSA	HLA-C*08:02	No	No	N.B.	1.2x10-2	Resolve Data S1 validation against Table S8 for this receptor before classifying.
