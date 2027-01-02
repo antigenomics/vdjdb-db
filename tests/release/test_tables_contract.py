@@ -86,7 +86,8 @@ pytestmark = pytest.mark.release
 # #1369 restores 7107 source-distinct library constructs after recovering omitted template labels.
 # #1371 consolidates13 source projections and restores one distinct beta-only clone.
 # #1409 adds 1,886, #1419 adds 35 and #1424 adds 30. #1410 remains pending.
-EXPECTED_RECORDS = 317_872
+# #1382 adds 97, #1412 adds 17 and #1422 adds 31 assays plus PDB 9Y7Y.
+EXPECTED_RECORDS = 318_018
 
 
 @pytest.fixture(scope="module")
