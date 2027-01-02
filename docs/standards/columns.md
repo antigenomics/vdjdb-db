@@ -25,6 +25,13 @@ The source chunks retain reported alternatives; the dictionary supplies the cano
 representative in assembled outputs. This label does not establish a unique biological
 origin for a peptide shared between proteins or organisms.
 
+One curator-approved exception applies to `VMAPRTLIL` ([#1412](https://github.com/antigenomics/vdjdb-db/issues/1412)).
+Walters Table 1 and Extended Data Table 1 identify human self VL9 from the HLA-C
+leader. The structural observations 2ESV and 5W1V report the same peptide from
+CMV UL40. Preserve `HomoSapiens` / `HLA-C` and `CMV` / `UL40` on their respective
+observations. Leave this peptide out of the peptide-only patch dictionary.
+The reported origin is independent of whether a particular donor carries that leader.
+
 MHC completion preserves a reported chain and first recovers a partner from the
 publication or construct description. Otherwise, the most commonly used compatible
 partner is imputed. Let $C(b)$ contain compatible alpha alleles for known beta allele
