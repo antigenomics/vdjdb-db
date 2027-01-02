@@ -1,0 +1,3 @@
+reference.id	source	meta.subject.id	meta.clone.id	cdr3.alpha	v.alpha	j.alpha	cdr3.beta	antigen.epitope	comment
+PMID:42886732	Table 1	MK21	P	CAD#PTSNDYKLSF	TRAV5	TRAJ20	CASSPGGREQYF	GLDNHTILL	Beta already imported. Confirm the ambiguous alpha residue before amending the observation.
+PMID:42886732	Table 1	FB3	AX	CAASGGSQGNLXF	TRAV29/DV5	TRAJ42	CASSEGWGRYEQYF	GLDNHTILL	Beta already imported. Confirm the ambiguous alpha residue before amending the observation.
