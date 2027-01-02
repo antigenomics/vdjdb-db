@@ -82,7 +82,7 @@ uv run python processing/proofread_structure_files.py --structures out/inputs/st
 
 Inspect the current manifest sizes and available disk before fetching pinned raw inputs. Omit `--fetch` for an existing mirror. Downloads are inputs; all computed audit tables
 are regenerated. Verify streamed archives, current model links against reviewed coordinate-sequence
-metadata and all 368 current native accessions, rather than only the historical 360-accession PDB
+metadata and all 371 current native accessions, rather than only the historical 360-accession PDB
 aggregate. CI hashes the coordinate contents but does not independently re-extract chain sequences. Keep lineage
 associations separate from sequence matches. Upload the Parquet/JSON reports as build artifacts;
 no source chunk is changed by this check. Audit supplemental assets and current links separately.
