@@ -27,11 +27,11 @@ MIN_OCCURRENCES = 50
 #: Measured on the combined import using human TRB observations joined by record_id.
 #: Publication retrieval is tested separately; it cannot establish receptor specificity.
 EXPECTED = {
-    "documents": 848,
+    "documents": 851,
     "kmers_scored": 354,
     "top_kmer": "k:IRS",
-    "top_lift": 13.708959,
-    "median_lift": 0.846265,
+    "top_lift": 13.719436,
+    "median_lift": 0.849934,
     "motif_kmers": 19,
     "motif_above_median": 19,
 }
@@ -85,7 +85,8 @@ def scored(tables: dict[str, pl.DataFrame]) -> list[tuple[float, str]]:
     # PDB9GV6 adds one human TRB observation outside the unchanged GILGFVFTL cohort (#1133).
     # #1369 restores 7107 template-labelled TRB observations; the GIL cohort is unchanged.
     # #1419 and #1424 add 23 and 30 human TRB observations outside GILGFVFTL.
-    assert result["units"][0] == 265189
+    # #1382, #1412 and #1422 add 146 human beta chains outside GILGFVFTL.
+    assert result["units"][0] == 265335
     # #1371 consolidates one redundant GIL observation; motif acceptance is unchanged.
     assert result["given_units"][0] == 18588
     return [(row["lift"], row["term"]) for row in result.iter_rows(named=True)]
