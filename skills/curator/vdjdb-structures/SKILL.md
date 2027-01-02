@@ -100,7 +100,7 @@ Check its current download sizes and available disk first.
 The audit verifies every digest and streams all declared archives without extraction. It checks
 current links against reviewed coordinate-sequence metadata and verifies coverage for every native
 accession in current records. CI does not independently re-extract chain sequences.
-The current scope is 367 native accessions across all chunks; the older 360-accession count
+The current scope is 368 native accessions across all chunks; the older 360-accession count
 covers only the PDB aggregate chunk. No chunk or coordinate is edited.
 
 Inspect `structure_files.parquet`, `native_structure_files.parquet`,
