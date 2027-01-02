@@ -481,7 +481,7 @@ The latter appears in the definitive tables and full paired export; its unreport
 remain blank, so the unchanged default legacy chain/slim filter excludes it. Coordinates are
 available for all 360 declared PDB_Database accessions after eighteen missing accessions were
 downloaded. That historical count covers the PDB aggregate chunk only; the current independent
-audit checks all 367 native accessions declared across the current records. The supplemental `data/pdb_sources/` mmCIF files retain deposited coordinates, chain
+audit checks all 368 native accessions declared across the current records. The supplemental `data/pdb_sources/` mmCIF files retain deposited coordinates, chain
 IDs and literal chemistry; they are not interchangeable with the historical canonical-frame PDBs.
 
 The [supplemental structure catalogue](https://huggingface.co/datasets/isalgo/vdjdb_structure_models/tree/main/metadata/supplemental)
