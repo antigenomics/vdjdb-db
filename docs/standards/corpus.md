@@ -210,7 +210,7 @@ never an output of it.
 | File | Contents | Committed |
 |---|---|---|
 | `corpus/pubmed.tsv` | `reference.id, pmid, year, journal, title, doi, abstract_words, abstract_sha256` | yes |
-| `corpus/text_terms.tsv` | `reference.id, term, tf` | yes |
+| `corpus/text_terms.tsv.gz` | `reference.id, term, tf` | yes |
 
 No abstract text is stored or shipped. `abstract_sha256` says whether an abstract changed between
 refreshes and `abstract_words` gives its length, so the corpus is auditable without keeping the prose;
