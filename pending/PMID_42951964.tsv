@@ -1,0 +1,41 @@
+reference.id	figure	assay	clone	culture.rank	cdr3.alpha	v.alpha	j.alpha	cdr3.beta	v.beta	j.beta	stimulus	peptide	outcome	comment
+PMID:42951964	5k,l	T-FINDER	TCR14		CAVKRGGSNYKLTF	TRAV12-2	TRAJ53	CASRGTDTQYF	TRBV12-3	TRBJ2-3	IFI44L-2	DLTPRNRYSICGLAY	responsive	Authors infer class II. Neither restricting chain reported. Peptide from Fig. 4.
+PMID:42951964	5k	T-FINDER	TCR14		CAVKRGGSNYKLTF	TRAV12-2	TRAJ53	CASRGTDTQYF	TRBV12-3	TRBJ2-3	IFI44L-1	VNPQFKPDLTPRNRY	nonresponsive	No restricting HLA identified for this assay. Peptide from Fig. 4.
+PMID:42951964	5k	T-FINDER	TCR14		CAVKRGGSNYKLTF	TRAV12-2	TRAJ53	CASRGTDTQYF	TRBV12-3	TRBJ2-3	10-mer pool		nonresponsive	No restricting HLA identified for this assay. Six overlapping IFI44L-2 peptides tested together.
+PMID:42951964	5l	T-FINDER	TCR14		CAVKRGGSNYKLTF	TRAV12-2	TRAJ53	CASRGTDTQYF	TRBV12-3	TRBJ2-3	OAS1-1	HWISQNNLAPLDVCF	nonresponsive	No restricting HLA identified for this assay. Peptide from Fig. 4.
+PMID:42951964	5l	T-FINDER	TCR14		CAVKRGGSNYKLTF	TRAV12-2	TRAJ53	CASRGTDTQYF	TRBV12-3	TRBJ2-3	OAS1-2	LDVCFLLTGDVLLVS	nonresponsive	No restricting HLA identified for this assay. Peptide from Fig. 4.
+PMID:42951964	5l	T-FINDER	TCR14		CAVKRGGSNYKLTF	TRAV12-2	TRAJ53	CASRGTDTQYF	TRBV12-3	TRBJ2-3	RSAD2-1		nonresponsive	No restricting HLA identified for this assay. Confirm literal reagent sequence.
+PMID:42951964	5l	T-FINDER	TCR14		CAVKRGGSNYKLTF	TRAV12-2	TRAJ53	CASRGTDTQYF	TRBV12-3	TRBJ2-3	RSAD2-2	PPFITEIPFCYFVPY	nonresponsive	No restricting HLA identified for this assay. Peptide from Fig. 4.
+PMID:42951964	5l	T-FINDER	TCR14		CAVKRGGSNYKLTF	TRAV12-2	TRAJ53	CASRGTDTQYF	TRBV12-3	TRBJ2-3	IFI44-1		nonresponsive	No restricting HLA identified for this assay. Confirm literal reagent sequence.
+PMID:42951964	5l	T-FINDER	TCR14		CAVKRGGSNYKLTF	TRAV12-2	TRAJ53	CASRGTDTQYF	TRBV12-3	TRBJ2-3	MX1-1		nonresponsive	No restricting HLA identified for this assay. Confirm literal reagent sequence.
+PMID:42951964	5l	T-FINDER	TCR14		CAVKRGGSNYKLTF	TRAV12-2	TRAJ53	CASRGTDTQYF	TRBV12-3	TRBJ2-3	MX1-2		nonresponsive	No restricting HLA identified for this assay. Confirm literal reagent sequence.
+PMID:42951964	5l	T-FINDER	TCR14		CAVKRGGSNYKLTF	TRAV12-2	TRAJ53	CASRGTDTQYF	TRBV12-3	TRBJ2-3	MX1-3	REGAGRRKEEEILGF	nonresponsive	No restricting HLA identified for this assay. Peptide from Fig. 4.
+PMID:42951964	5l	T-FINDER	TCR14		CAVKRGGSNYKLTF	TRAV12-2	TRAJ53	CASRGTDTQYF	TRBV12-3	TRBJ2-3	MX1-4		nonresponsive	No restricting HLA identified for this assay. Confirm literal reagent sequence.
+PMID:42951964	5l	T-FINDER	TCR14		CAVKRGGSNYKLTF	TRAV12-2	TRAJ53	CASRGTDTQYF	TRBV12-3	TRBJ2-3	MX1-5	GFPVQLGNRLFHGGD	nonresponsive	No restricting HLA identified for this assay. Peptide from Fig. 4.
+PMID:42951964	5l	T-FINDER	TCR14		CAVKRGGSNYKLTF	TRAV12-2	TRAJ53	CASRGTDTQYF	TRBV12-3	TRBJ2-3	MX1-6	RLFHGGDLSAPDGLS	nonresponsive	No restricting HLA identified for this assay. Peptide from Fig. 4.
+PMID:42951964	5l	T-FINDER	TCR14		CAVKRGGSNYKLTF	TRAV12-2	TRAJ53	CASRGTDTQYF	TRBV12-3	TRBJ2-3	IFI44La		nonresponsive	No restricting HLA identified for this assay. Confirm literal reagent sequence.
+PMID:42951964	5l	T-FINDER	TCR14		CAVKRGGSNYKLTF	TRAV12-2	TRAJ53	CASRGTDTQYF	TRBV12-3	TRBJ2-3	IFI44Lb		nonresponsive	No restricting HLA identified for this assay. Confirm literal reagent sequence.
+PMID:42951964	5l	T-FINDER	TCR14		CAVKRGGSNYKLTF	TRAV12-2	TRAJ53	CASRGTDTQYF	TRBV12-3	TRBJ2-3	IFI44Lc		nonresponsive	No restricting HLA identified for this assay. Confirm literal reagent sequence.
+PMID:42951964	5k	T-FINDER	TCR13		CAVSGSAGGTSYGKLTF			CASSRSGGEETQYF			IFI44L-2	DLTPRNRYSICGLAY	nonresponsive	No restricting HLA identified for this assay. Fig. 5k labels TCRA with TRBV4-2/TRBJ2-5 and TCRB with TRAV8-4/TRAJ52. Resolve swapped loci. Peptide from Fig. 4.
+PMID:42951964	5k	T-FINDER	TCR13		CAVSGSAGGTSYGKLTF			CASSRSGGEETQYF			IFI44L-1	VNPQFKPDLTPRNRY	nonresponsive	No restricting HLA identified for this assay. Fig. 5k labels TCRA with TRBV4-2/TRBJ2-5 and TCRB with TRAV8-4/TRAJ52. Resolve swapped loci. Peptide from Fig. 4.
+PMID:42951964	5k	T-FINDER	TCR13		CAVSGSAGGTSYGKLTF			CASSRSGGEETQYF			10-mer pool		nonresponsive	No restricting HLA identified for this assay. Fig. 5k labels TCRA with TRBV4-2/TRBJ2-5 and TCRB with TRAV8-4/TRAJ52. Resolve swapped loci. Six overlapping IFI44L-2 peptides tested together.
+PMID:42951964	S11c	clonoSEQ		1				CASSEAGDYEQYF	TCRBV05-01*01		IFI44L-1	VNPQFKPDLTPRNRY	unassigned	Patient I. Culture stimulus and row rank alone establish neither specificity nor restriction.
+PMID:42951964	S11c	clonoSEQ		2				CASGLPWGGAGEQFF	TCRBV12-05*01		IFI44L-1	VNPQFKPDLTPRNRY	unassigned	Patient I. Culture stimulus and row rank alone establish neither specificity nor restriction.
+PMID:42951964	S11c	clonoSEQ		3				CASSLMRRPSGNTIYF	TCRBV11-02		IFI44L-1	VNPQFKPDLTPRNRY	unassigned	Patient I. Culture stimulus and row rank alone establish neither specificity nor restriction.
+PMID:42951964	S11c	clonoSEQ		4				CASSRSDRLGGYTF	TCRBV06-02/06-03*01		IFI44L-1	VNPQFKPDLTPRNRY	unassigned	Patient I. Culture stimulus and row rank alone establish neither specificity nor restriction.
+PMID:42951964	S11c	clonoSEQ		5				CSGGQARVLGSYEQYF	TCRBV20		IFI44L-1	VNPQFKPDLTPRNRY	unassigned	Patient I. Culture stimulus and row rank alone establish neither specificity nor restriction.
+PMID:42951964	S11c	clonoSEQ		6				CAWSVRTGQGAEQYF	TCRBV30-01*01		IFI44L-1	VNPQFKPDLTPRNRY	unassigned	Patient I. Culture stimulus and row rank alone establish neither specificity nor restriction.
+PMID:42951964	S11c	clonoSEQ		7				CASSYKGGNEKLFF	TCRBV06-06*01		IFI44L-1	VNPQFKPDLTPRNRY	unassigned	Patient I. Culture stimulus and row rank alone establish neither specificity nor restriction.
+PMID:42951964	S11c	clonoSEQ		8				CASSVSGSMNEQYF	TCRBV07-06*01		IFI44L-1	VNPQFKPDLTPRNRY	unassigned	Patient I. Culture stimulus and row rank alone establish neither specificity nor restriction.
+PMID:42951964	S11c	clonoSEQ		9				CASSPGTSGRLGPSYEQYF	TCRBV07-02		IFI44L-1	VNPQFKPDLTPRNRY	unassigned	Patient I. Culture stimulus and row rank alone establish neither specificity nor restriction.
+PMID:42951964	S11c	clonoSEQ		10				CATSRDRVGAFGYTF	TCRBV15-01*02		IFI44L-1	VNPQFKPDLTPRNRY	unassigned	Patient I. Culture stimulus and row rank alone establish neither specificity nor restriction.
+PMID:42951964	S11c	clonoSEQ		1				CASSLDLGGGYEQYF	TCRBV11-02*03		IFI44L-2	DLTPRNRYSICGLAY	unassigned	Patient I. Culture stimulus and row rank alone establish neither specificity nor restriction.
+PMID:42951964	S11c	clonoSEQ		2				CSAPRLAGGAEGSYNEQFF	TCRBV20		IFI44L-2	DLTPRNRYSICGLAY	unassigned	Patient I. Culture stimulus and row rank alone establish neither specificity nor restriction.
+PMID:42951964	S11c	clonoSEQ		3				CSGGQARVLGSYEQYF	TCRBV20		IFI44L-2	DLTPRNRYSICGLAY	unassigned	Patient I. Culture stimulus and row rank alone establish neither specificity nor restriction.
+PMID:42951964	S11c	clonoSEQ		4				CASSYYPEGTEAFF	TCRBV06-05*01		IFI44L-2	DLTPRNRYSICGLAY	unassigned	Patient I. Culture stimulus and row rank alone establish neither specificity nor restriction.
+PMID:42951964	S11c	clonoSEQ		5				CASAIGGGTSGSYEQYF	TCRBV05-01*01		IFI44L-2	DLTPRNRYSICGLAY	unassigned	Patient I. Culture stimulus and row rank alone establish neither specificity nor restriction.
+PMID:42951964	S11c	clonoSEQ		6				CAWGQNGNTIYF	TCRBV30-01*05		IFI44L-2	DLTPRNRYSICGLAY	unassigned	Patient I. Culture stimulus and row rank alone establish neither specificity nor restriction.
+PMID:42951964	S11c	clonoSEQ		7				CAGTSGYNEQFF	TCRBV23-01*01		IFI44L-2	DLTPRNRYSICGLAY	unassigned	Patient I. Culture stimulus and row rank alone establish neither specificity nor restriction.
+PMID:42951964	S11c	clonoSEQ		8				CASRGTDTQYF	TCRBV12-03/12-04*01		IFI44L-2	DLTPRNRYSICGLAY	unassigned	Patient I. Culture stimulus and row rank alone establish neither specificity nor restriction.
+PMID:42951964	S11c	clonoSEQ		9				CASSPRRNAEAFF	TCRBV07-03*01		IFI44L-2	DLTPRNRYSICGLAY	unassigned	Patient I. Culture stimulus and row rank alone establish neither specificity nor restriction.
+PMID:42951964	S11c	clonoSEQ		10				CASSGGGVAREQFF	TCRBV18-01*01		IFI44L-2	DLTPRNRYSICGLAY	unassigned	Patient I. Culture stimulus and row rank alone establish neither specificity nor restriction.
