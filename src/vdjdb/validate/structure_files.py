@@ -17,7 +17,7 @@ import polars as pl
 
 from ..emit.vdjdb3 import read_table
 
-REVISION = 'eb3dd781b8dbeaa4ce347e3761f7bdb1be44cb57'
+REVISION = '19b5fa28733a69fcb4d7467e002ce30db1d8e83b'
 BASE_URL = f'https://huggingface.co/datasets/isalgo/vdjdb_structure_models/resolve/{REVISION}/'
 
 
