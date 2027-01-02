@@ -88,7 +88,8 @@ pytestmark = pytest.mark.release
 # #1409 adds 1,886, #1419 adds 35 and #1424 adds 30. #1410 remains pending.
 # #1382 adds 97, #1412 adds 17 and #1422 adds 31 assays plus PDB 9Y7Y.
 # #1415 adds 52 assays and 3 structures, #457 adds 28, #563 adds 2 and #1231 adds 6.
-EXPECTED_RECORDS = 318_109
+# #1409 adds two deposited staining calls and #1424 adds P118.
+EXPECTED_RECORDS = 318_112
 
 
 @pytest.fixture(scope="module")
