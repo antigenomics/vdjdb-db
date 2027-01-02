@@ -85,7 +85,8 @@ pytestmark = pytest.mark.release
 # PMID40154610 / PDB9GV6 adds one paired structural binding observation (#1133).
 # #1369 restores 7107 source-distinct library constructs after recovering omitted template labels.
 # #1371 consolidates13 source projections and restores one distinct beta-only clone.
-EXPECTED_RECORDS = 315_921
+# #1409 adds 1,886, #1419 adds 35 and #1424 adds 30. #1410 remains pending.
+EXPECTED_RECORDS = 317_872
 
 
 @pytest.fixture(scope="module")
